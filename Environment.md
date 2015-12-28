@@ -7,7 +7,8 @@
 * 推荐集成开发环境：Wamp/LAMP
 
 ## 服务器配置步骤
-_（由于软件安装位置不同，使用$root作为wamp安装根目录进行说明，下同）_
+_（由于软件安装位置不同，使用$root作为wamp安装根目录进行说明，下同）_  
+
 1. 修改服务器（apache）配置文件
     找到$root/bin/apache/Apaache2.2.21/conf/httpd.conf文件，修改(190行或者240行左右)
 `<Directory />   
