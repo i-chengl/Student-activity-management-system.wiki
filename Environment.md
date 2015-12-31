@@ -1,6 +1,6 @@
 # 开发环境
 ## 推荐软件&语言
-* IDE 推荐：eclipse-php /phpstorm / php studio
+* IDE 推荐：[eclipse-php](http://www.eclipse.org/downloads/packages/eclipse-php-developers/mars1) /phpstorm / php studio
 * 服务器：apache
 * 数据库：mysql
 * 语言：PHP（php5.4.``0以上版本）
